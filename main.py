@@ -15,3 +15,9 @@ class car :
 
 def to_dict(self):
     return self.__dict__
+
+
+
+print ("bu faylda ish tugadi")
+
+
